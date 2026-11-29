@@ -115,12 +115,12 @@
       <sub>Omar Courtz</sub>
     </td>
     <td align="center" valign="top" width="175">
-      <a href="https://open.spotify.com/intl-es/album/4FftCsAcXXD1nFO9RFUNFO"><img src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022ea1f035463d11e1fc3b193d" width="145" alt="nadie sabe lo que va a pasar mañana album cover" /></a><br/>
+      <a href="https://open.spotify.com/intl-es/album/4FftCsAcXXD1nFO9RFUNFO"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022ea1f035463d11e1fc3b193d" width="145" alt="nadie sabe lo que va a pasar mañana album cover" /></a><br/>
       <strong>nadie sabe lo que va a pasar mañana</strong><br/>
       <sub>Bad Bunny</sub>
     </td>
     <td align="center" valign="top" width="175">
-      <a href="https://open.spotify.com/intl-es/album/7Lv6VzSqIz1sAssK2JUskG"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ef88ad49166e31598ff7d4d0" width="145" alt="$AD BOYZ 4 LIFE II album cover" /></a><br/>
+      <a href="https://open.spotify.com/intl-es/album/7Lv6VzSqIz1sAssK2JUskG"><img src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ef88ad49166e31598ff7d4d0" width="145" alt="$AD BOYZ 4 LIFE II album cover" /></a><br/>
       <strong>$AD BOYZ 4 LIFE II</strong><br/>
       <sub>Junior H</sub>
     </td>
@@ -132,17 +132,17 @@
       <sub>Sabrina Carpenter</sub>
     </td>
     <td align="center" valign="top" width="175">
-      <a href="https://open.spotify.com/intl-es/album/3jB9yFDwRe3KhtGnHXJntk"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021e9a057052d59004caf47e22" width="145" alt="PRISM album cover" /></a><br/>
+      <a href="https://open.spotify.com/intl-es/album/3jB9yFDwRe3KhtGnHXJntk"><img src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021e9a057052d59004caf47e22" width="145" alt="PRISM album cover" /></a><br/>
       <strong>PRISM</strong><br/>
       <sub>Katy Perry</sub>
     </td>
     <td align="center" valign="top" width="175">
-      <a href="https://open.spotify.com/intl-es/album/4jox3ip1I39DFC2B7R5qLH"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022fb583ed96f8f35cbf2897ba" width="145" alt="GÉNESIS album cover" /></a><br/>
+      <a href="https://open.spotify.com/intl-es/album/4jox3ip1I39DFC2B7R5qLH"><img src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022fb583ed96f8f35cbf2897ba" width="145" alt="GÉNESIS album cover" /></a><br/>
       <strong>GÉNESIS</strong><br/>
       <sub>Peso Pluma</sub>
     </td>
     <td align="center" valign="top" width="175">
-      <a href="https://open.spotify.com/intl-es/album/4eLPsYPBmXABThSJ821sqY"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028b52c6b9bc4e43d873869699" width="145" alt="DAMN. album cover" /></a><br/>
+      <a href="https://open.spotify.com/intl-es/album/4eLPsYPBmXABThSJ821sqY"><img src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028b52c6b9bc4e43d873869699" width="145" alt="DAMN. album cover" /></a><br/>
       <strong>DAMN.</strong><br/>
       <sub>Kendrick Lamar</sub>
     </td>
