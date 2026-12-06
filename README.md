@@ -115,12 +115,12 @@
       <sub>Omar Courtz</sub>
     </td>
     <td align="center" valign="top" width="175">
-      <a href="https://open.spotify.com/intl-es/album/4FftCsAcXXD1nFO9RFUNFO"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022ea1f035463d11e1fc3b193d" width="145" alt="nadie sabe lo que va a pasar mañana album cover" /></a><br/>
+      <a href="https://open.spotify.com/intl-es/album/4FftCsAcXXD1nFO9RFUNFO"><img src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022ea1f035463d11e1fc3b193d" width="145" alt="nadie sabe lo que va a pasar mañana album cover" /></a><br/>
       <strong>nadie sabe lo que va a pasar mañana</strong><br/>
       <sub>Bad Bunny</sub>
     </td>
     <td align="center" valign="top" width="175">
-      <a href="https://open.spotify.com/intl-es/album/7Lv6VzSqIz1sAssK2JUskG"><img src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ef88ad49166e31598ff7d4d0" width="145" alt="$AD BOYZ 4 LIFE II album cover" /></a><br/>
+      <a href="https://open.spotify.com/intl-es/album/7Lv6VzSqIz1sAssK2JUskG"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ef88ad49166e31598ff7d4d0" width="145" alt="$AD BOYZ 4 LIFE II album cover" /></a><br/>
       <strong>$AD BOYZ 4 LIFE II</strong><br/>
       <sub>Junior H</sub>
     </td>
