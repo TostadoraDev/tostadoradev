@@ -115,7 +115,7 @@
       <sub>Omar Courtz</sub>
     </td>
     <td align="center" valign="top" width="175">
-      <a href="https://open.spotify.com/intl-es/album/4FftCsAcXXD1nFO9RFUNFO"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022ea1f035463d11e1fc3b193d" width="145" alt="nadie sabe lo que va a pasar mañana album cover" /></a><br/>
+      <a href="https://open.spotify.com/intl-es/album/4FftCsAcXXD1nFO9RFUNFO"><img src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022ea1f035463d11e1fc3b193d" width="145" alt="nadie sabe lo que va a pasar mañana album cover" /></a><br/>
       <strong>nadie sabe lo que va a pasar mañana</strong><br/>
       <sub>Bad Bunny</sub>
     </td>
@@ -142,7 +142,7 @@
       <sub>Peso Pluma</sub>
     </td>
     <td align="center" valign="top" width="175">
-      <a href="https://open.spotify.com/intl-es/album/4eLPsYPBmXABThSJ821sqY"><img src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028b52c6b9bc4e43d873869699" width="145" alt="DAMN. album cover" /></a><br/>
+      <a href="https://open.spotify.com/intl-es/album/4eLPsYPBmXABThSJ821sqY"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028b52c6b9bc4e43d873869699" width="145" alt="DAMN. album cover" /></a><br/>
       <strong>DAMN.</strong><br/>
       <sub>Kendrick Lamar</sub>
     </td>
